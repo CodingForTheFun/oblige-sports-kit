@@ -1,0 +1,48 @@
+{
+  "name": "@obligeprops/sports-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js ESM primitives for sports odds devigging, Kelly sizing, prediction evaluation metrics, canonical team/player normalization, DFS fantasy scoring, and resilient async utilities.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "homepage": "https://github.com/CodingForTheFun/oblige-sports-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CodingForTheFun/oblige-sports-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodingForTheFun/oblige-sports-kit/issues"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./odds": "./src/odds/devig.mjs",
+    "./kelly": "./src/betting/kelly.mjs",
+    "./metrics": "./src/evaluation/metrics.mjs",
+    "./periods": "./src/periods/research-period.mjs",
+    "./fantasy": "./src/fantasy/fantasy-scoring.mjs",
+    "./teams": "./src/identity/canonical-teams.mjs",
+    "./players": "./src/identity/player-name.mjs",
+    "./books": "./src/constants/books.mjs",
+    "./hash": "./src/utils/stable-hash.mjs",
+    "./cooperative-work": "./src/runtime/cooperative-work.mjs",
+    "./provider-breaker": "./src/runtime/provider-breaker.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Ty Siler <support@obligeprops.com> (https://www.obligeprops.com)",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sports-analytics",
+    "odds",
+    "devig",
+    "kelly-criterion",
+    "brier-score",
+    "calibration",
+    "fantasy-scoring",
+    "circuit-breaker",
+    "esm"
+  ]
+}
